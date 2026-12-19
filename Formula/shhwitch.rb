@@ -1,27 +1,27 @@
 class Shhwitch < Formula
   desc "Rotate T3 Code accounts using provider quota windows"
   homepage "https://github.com/ericlitman/shhwitch"
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/ericlitman/shhwitch/releases/download/v0.1.0/shhwitch_0.1.0_darwin_arm64.tar.gz"
-      sha256 "965f1cbf0cefd824483f8e2e97df756b460c5beae4aae5ebf6538875f52cc9ec"
+      url "https://github.com/ericlitman/shhwitch/releases/download/v0.1.1/shhwitch_0.1.1_darwin_arm64.tar.gz"
+      sha256 "fff267928198c8e50db0d27b074a40dbbfbd92217112c4a7847fc44c13e61a62"
     end
     on_intel do
-      url "https://github.com/ericlitman/shhwitch/releases/download/v0.1.0/shhwitch_0.1.0_darwin_amd64.tar.gz"
-      sha256 "a59d7dfbd263fe8aaf99489ae805d349068165873918e5d09911a57060235ac0"
+      url "https://github.com/ericlitman/shhwitch/releases/download/v0.1.1/shhwitch_0.1.1_darwin_amd64.tar.gz"
+      sha256 "14c6a96254abc5a160524aa183698b7c1af927696526dd63c2a191a2b7a37049"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ericlitman/shhwitch/releases/download/v0.1.0/shhwitch_0.1.0_linux_arm64.tar.gz"
-      sha256 "18e180aba725110ce6a17f11e0781f45a67122c3f033f5bc9109c246130f963b"
+      url "https://github.com/ericlitman/shhwitch/releases/download/v0.1.1/shhwitch_0.1.1_linux_arm64.tar.gz"
+      sha256 "d366389cc6ca530706526101a4d586a1eba10ede60a0586ba2b1f5fff91de06a"
     end
     on_intel do
-      url "https://github.com/ericlitman/shhwitch/releases/download/v0.1.0/shhwitch_0.1.0_linux_amd64.tar.gz"
-      sha256 "0e11987aeff05e8f4e5fd696ec3101f9b7ec2991fdf632f94e76fca02281ac29"
+      url "https://github.com/ericlitman/shhwitch/releases/download/v0.1.1/shhwitch_0.1.1_linux_amd64.tar.gz"
+      sha256 "e76880500fc9e97ae939ef62dbc7ce5f0e881c6d169e334ae0a6bcfbfc5924b3"
     end
   end
 
