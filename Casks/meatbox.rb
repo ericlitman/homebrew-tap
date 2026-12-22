@@ -1,6 +1,6 @@
 cask "meatbox" do
-  version "0.1.6"
-  sha256 "b92cd8f0f2d4371877e304f45fcf159cc46971671182903d73e6668bb300eb66"
+  version "0.1.7"
+  sha256 "b32d427f242305661fe987e441148bde4c83a7747869cd6de6d1e35c5b8b880a"
 
   url "https://github.com/ericlitman/meatbox/releases/download/v#{version}/Meatbox.dmg"
   name "Meatbox"
