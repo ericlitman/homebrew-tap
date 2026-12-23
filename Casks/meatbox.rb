@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 cask "meatbox" do
   version "0.1.9"
   sha256 "c01f111ad9bb08e85ac1c3c6b50f15b1353349a4719271f8c30b3cff75ba114a"
