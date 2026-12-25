@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "meatbox" do
-  version "0.1.9"
-  sha256 "c01f111ad9bb08e85ac1c3c6b50f15b1353349a4719271f8c30b3cff75ba114a"
+  version "0.1.10"
+  sha256 "bd7b4f9c6d51c31d3ad7be5ba5cd36e2f1998bf34920229eace8eedb334c8bd3"
 
   url "https://github.com/ericlitman/meatbox/releases/download/v#{version}/Meatbox.dmg"
   name "Meatbox"
